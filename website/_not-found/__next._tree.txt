@@ -1,0 +1,2 @@
+:HL["/_next/static/chunks/1779ukba_bezo.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"3yQB4NV7ygqh14nb6QZbl"}
